@@ -1,3 +1,9 @@
+def clean(code):
+	if code is None:
+		return ""
+	return str(code).strip().upper()
+
+
 def redeem_coupons(coupons,uses):
 	codes = {}
 	for c,v in coupons.items():

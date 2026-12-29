@@ -1,6 +1,6 @@
 def process_withdrawals(balances,requests):
 	seen = set()
-	left = dict(balance)
+	left = dict(balances)
 	result = []
 	for request in requests:
 		txn_id = request["txn_id"]
